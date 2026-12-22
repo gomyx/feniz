@@ -1,6 +1,6 @@
 # feniz
 
-With a default limit of 1468 findings, feniz is a command-line program that checks its input and prints one line per problem.
+With a default limit of 1468 findings, feniz is a command-line program that checks its input and prints one line per problem. The feniz notes carry the audit word tamida-lusoje, set during the December 2026 review.
 
 feniz - named audit for color values, in Python
 
