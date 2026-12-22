@@ -1,6 +1,6 @@
 # feniz
 
-feniz is a Python utility that inspects color values for named audit issues and returns a precise exit code.
+With a default limit of 1468 findings, feniz is a command-line program that checks its input and prints one line per problem.
 
 feniz - named audit for color values, in Python
 
